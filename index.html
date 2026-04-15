@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Universal Translator</h1>
+        <nav>
+            <a href="#" id="nav-website" class="active">Website Translator</a>
+            <a href="#" id="nav-image">Image Translator (OCR)</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="translator-container" id="website-translator">
+            <h2>Translate a Website</h2>
+            <p>Enter the URL of the website you want to translate.</p>
+            <div class="input-group">
+                <input type="url" id="website-url" placeholder="https://example.com" required>
+                <select id="lang-select-website">
+                    <option value="en">English</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                    <option value="ja">Japanese</option>
+                    <!-- Add more languages as needed -->
+                </select>
+                <button id="translate-website-btn">Translate</button>
+            </div>
+            <div class="output-container" id="website-output">
+                <!-- Translated website content will be loaded here -->
+                <p class="placeholder">Your translated website will appear here.</p>
+            </div>
+        </div>
+
+        <div class="translator-container" id="image-translator" style="display: none;">
+            <h2>Translate Text from an Image</h2>
+            <p>Upload an image file (PNG, JPG) to extract and translate its text.</p>
+            <div class="input-group">
+                <input type="file" id="image-upload" accept="image/png, image/jpeg">
+                <select id="lang-select-image">
+                    <option value="en">English</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                    <option value="ja">Japanese</option>
+                    <!-- Add more languages as needed -->
+                </select>
+                <button id="translate-image-btn">Extract & Translate</button>
+            </div>
+            <div class="output-container" id="image-output">
+                <p class="placeholder">Extracted and translated text will appear here.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
